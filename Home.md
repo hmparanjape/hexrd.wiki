@@ -2,7 +2,7 @@
 **hexrd** is a python-based framework for visualization and analysis of diffraction data. A key strength of hexrd is to reconstruct grain-level microstructural information from 2D high-energy diffraction datasets.
 
 # Getting started
-1. Installing hexrd on Mac or Linux
+1. [Installing hexrd on Mac or Linux](https://github.com/hmparanjape/hexrd/wiki/Installing-hexrd-on-Mac-or-Linux)
 2. [Installing hexrd on Mac or Linux for development](https://github.com/hmparanjape/hexrd/wiki/Installing-hexrd-on-Mac-or-Linux-for-development)
 3. Basic usage
 4. Calibrating detector using CeO2 powder data
