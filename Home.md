@@ -9,4 +9,4 @@ This software is primarily developed at [praxes/hexrd](https://github.com/praxes
 3. [Basic usage](https://github.com/hmparanjape/hexrd/wiki/Basic-usage)
 4. [Calibrating detector using CeO2 powder data](https://github.com/hmparanjape/hexrd/wiki/Calibrating-detector-using-CeO2-powder-data)
 5. [Caking data](https://github.com/hmparanjape/hexrd/wiki/Caking-data)
-6. Basic grain reconstruction
+6. [Basic grain reconstruction](https://github.com/hmparanjape/hexrd/wiki/Basic-grain-reconstruction)
