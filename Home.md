@@ -3,7 +3,7 @@
 
 # Getting started
 1. Installing hexrd on Mac or Linux
-2. Installing hexrd on Mac or Linux for development
+2. [Installing hexrd on Mac or Linux for development](https://github.com/hmparanjape/hexrd/wiki/Installing-hexrd-on-Mac-or-Linux-for-development)
 3. Basic usage
 4. Calibrating detector using CeO2 powder data
 5. Caking data
