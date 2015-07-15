@@ -7,6 +7,6 @@ This software is primarily developed at [praxes/hexrd](https://github.com/praxes
 1. [Installing hexrd on Mac or Linux](https://github.com/hmparanjape/hexrd/wiki/Installing-hexrd-on-Mac-or-Linux)
 2. [Installing hexrd on Mac or Linux for development](https://github.com/hmparanjape/hexrd/wiki/Installing-hexrd-on-Mac-or-Linux-for-development)
 3. [Basic usage](https://github.com/hmparanjape/hexrd/wiki/Basic-usage)
-4. Calibrating detector using CeO2 powder data
+4. [Calibrating detector using CeO2 powder data](https://github.com/hmparanjape/hexrd/wiki/Calibrating-detector-using-CeO2-powder-data)
 5. Caking data
 6. Basic grain reconstruction
