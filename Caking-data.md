@@ -14,9 +14,9 @@ This is easier to use. Good for a few datasets. See CLI method for batch process
 ![hexrd binned image](https://dl.dropboxusercontent.com/u/4101760/hexrd_howto/9.png)
 
 # Using command line
-**Note**: This is currently only in the [dev version](https://github.com/hmparanjape/hexrd).
-1. Create a project dir. Create a config file as in the [example](https://gist.github.com/hmparanjape/13aebfebacdceed3e2a8#file-example_config_caking-yml). Copy detector and material files to the dir.
-2. Run `hexrd cake-data config_file.yml`
-3. The program will run and save two-theta vs. intensity data and a GE2 file with _max-over-all-frames_ intensity data.
+**Note**: This is currently only in the [dev version](https://github.com/hmparanjape/hexrd).  
+1. Create a project dir. Create a config file as in the [example](https://gist.github.com/hmparanjape/13aebfebacdceed3e2a8#file-example_config_caking-yml). Copy detector and material files to the dir.  
+2. Run `hexrd cake-data config_file.yml`  
+3. The program will run and save two-theta vs. intensity data and a GE2 file with _max-over-all-frames_ intensity data.  
 
 Tip: The YAML file can have multiple analyses with different names. Great for batch processing.
